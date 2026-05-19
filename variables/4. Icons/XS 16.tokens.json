@@ -1,0 +1,25 @@
+{
+  "icon-size": {
+    "$type": "number",
+    "$value": 16,
+    "$extensions": {
+      "com.figma.variableId": "VariableID:152:12673",
+      "com.figma.scopes": [
+        "WIDTH_HEIGHT"
+      ]
+    }
+  },
+  "icon-stroke": {
+    "$type": "number",
+    "$value": 1.3300000429153442,
+    "$extensions": {
+      "com.figma.variableId": "VariableID:152:12674",
+      "com.figma.scopes": [
+        "STROKE_FLOAT"
+      ]
+    }
+  },
+  "$extensions": {
+    "com.figma.modeName": "XS 16"
+  }
+}

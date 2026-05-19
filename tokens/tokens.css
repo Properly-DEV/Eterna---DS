@@ -1,0 +1,359 @@
+/* ============================================================
+   Eterna — Design Tokens
+   Source: Figma Variables (W3C export) — Dark theme only
+   Generated: 2026-05-19
+   ============================================================ */
+
+@font-face {
+  font-family: "Aeonik Pro";
+  src: url("../assets/fonts/AeonikPro-Light.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Aeonik Pro";
+  src: url("../assets/fonts/AeonikPro-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Aeonik Pro";
+  src: url("../assets/fonts/AeonikPro-RegularItalic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Aeonik Pro";
+  src: url("../assets/fonts/AeonikPro-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+
+  /* ── Colors — Base ───────────────────────────────────────── */
+  --colors-base-white: #ffffff;
+  --colors-base-black: #000000;
+
+  /* ── Colors — Neutral ────────────────────────────────────── */
+  --colors-neutral-100: #f9f9fa;
+  --colors-neutral-200: #c3c3d1;
+  --colors-neutral-300: #a6a4ba;
+  --colors-neutral-400: #8886a3;
+  --colors-neutral-500: #6a688c;
+  --colors-neutral-600: #353351;
+  --colors-neutral-700: #201f33;
+  --colors-neutral-800: #181726;
+  --colors-neutral-900: #100f19;
+  --colors-neutral-950: #0d0c14;
+  --colors-neutral-1000: #08080d;
+
+  /* ── Colors — Primary (brand) ────────────────────────────── */
+  --colors-primary-50: #f6f5ff;
+  --colors-primary-100: #e3e0ff;
+  --colors-primary-200: #dad6ff;
+  --colors-primary-300: #c7c2ff;
+  --colors-primary-400: #b5adff;
+  --colors-primary-500: #a299ff;
+  --colors-primary-600: #827ad5;
+  --colors-primary-700: #635cab;
+  --colors-primary-800: #433d82;
+  --colors-primary-900: #241f58;
+  --colors-primary-950: #0b091f;
+
+  /* ── Colors — Secondary ──────────────────────────────────── */
+  --colors-secondary-500: #c089ff;
+  --colors-secondary-900: #110a1a;
+
+  /* ── Colors — Red (error) ────────────────────────────────── */
+  --colors-red-100: #ffe0e5;
+  --colors-red-200: #ffc1cb;
+  --colors-red-300: #ffa2b2;
+  --colors-red-400: #ff8398;
+  --colors-red-500: #ff647e;
+  --colors-red-600: #b74357;
+  --colors-red-700: #772835;
+  --colors-red-800: #1d0c0f;
+  --colors-red-900: #120709;
+
+  /* ── Colors — Green (success) ────────────────────────────── */
+  --colors-green-100: #e3fce8;
+  --colors-green-200: #c7fad2;
+  --colors-green-300: #aaf7bb;
+  --colors-green-400: #8ef5a5;
+  --colors-green-500: #72f28e;
+  --colors-green-600: #42a959;
+  --colors-green-700: #245c30;
+  --colors-green-800: #0f1510;
+  --colors-green-900: #071209;
+
+  /* ── Colors — Orange (warning) ───────────────────────────── */
+  --colors-orange-100: #ffefd6;
+  --colors-orange-200: #ffdfad;
+  --colors-orange-300: #ffce84;
+  --colors-orange-400: #ffbe5b;
+  --colors-orange-500: #ffae32;
+  --colors-orange-600: #ce8c28;
+  --colors-orange-700: #6b4914;
+  --colors-orange-800: #3a280a;
+  --colors-orange-900: #120c03;
+
+  /* ── Colors — Blue (info) ────────────────────────────────── */
+  --colors-blue-100: #d8e2fe;
+  --colors-blue-200: #b2c5fe;
+  --colors-blue-300: #8ba7fd;
+  --colors-blue-400: #658afd;
+  --colors-blue-500: #3e6dfc;
+  --colors-blue-600: #3258cd;
+  --colors-blue-700: #192f70;
+  --colors-blue-800: #0c1a41;
+  --colors-blue-900: #040a1b;
+
+  /* ── Colors — Foreground (semantic) ──────────────────────── */
+  --colors-fg-primary: #f9f9fa;
+  --colors-fg-secondary: #a6a4ba;
+  --colors-fg-tertiary: #8886a3;
+  --colors-fg-quaternary: #6a688c;
+  --colors-fg-primary-inverse: #0b091f;
+  --colors-fg-secondary-inverse: #353351;
+  --colors-fg-brand-primary: #a299ff;
+  --colors-fg-brand-secondary: #827ad5;
+  --colors-fg-brand-tertiary: #635cab;
+  --colors-fg-brand-quaternary: #433d82;
+  --colors-fg-brand-pink-primary: #c089ff;
+  --colors-fg-system-success-primary: #72f28e;
+  --colors-fg-system-success-secondary: #0f1510;
+  --colors-fg-system-warning-primary: #ffae32;
+  --colors-fg-system-warning-secondary: #ce8c28;
+  --colors-fg-system-error-primary: #ff647e;
+  --colors-fg-system-error-secondary: #1d0c0f;
+  --colors-fg-system-info-primary: #3e6dfc;
+  --colors-fg-system-info-secondary: #3258cd;
+
+  /* ── Colors — Background (semantic) ──────────────────────── */
+  --colors-bg-primary: #08080d;
+  --colors-bg-secondary: #100f19;
+  --colors-bg-tertiary: #181726;
+  --colors-bg-quarternary: #201f33;
+  --colors-bg-on-surface: #0d0c14;
+  --colors-bg-primary-inverse: #ffffff;
+  --colors-bg-secondary-inverse: #f9f9fa;
+  --colors-bg-brand-primary: #a299ff;
+  --colors-bg-brand-secondary: #827ad5;
+  --colors-bg-brand-tertiary: #433d82;
+  --colors-bg-brand-quarternary: #0b091f;
+  --colors-bg-system-success-primary: #72f28e;
+  --colors-bg-system-success-secondary: #245c30;
+  --colors-bg-system-success-tertiary: #0f1510;
+  --colors-bg-system-warning-primary: #ffae32;
+  --colors-bg-system-warning-secondary: #120c03;
+  --colors-bg-system-error-primary: #ff647e;
+  --colors-bg-system-error-secondary: #772835;
+  --colors-bg-system-error-tertiary: #1d0c0f;
+  --colors-bg-system-info-primary: #3e6dfc;
+  --colors-bg-system-info-secondary: #040a1b;
+
+  /* ── Colors — Border (semantic) ──────────────────────────── */
+  --colors-border-primary: #201f33;
+  --colors-border-secondary: #353351;
+  --colors-border-tertiary: #6a688c;
+  --colors-border-quarternary: #8886a3;
+  --colors-border-brand-primary: #b5adff;
+  --colors-border-brand-secondary: #a299ff;
+  --colors-border-brand-tertiary: #827ad5;
+  --colors-border-focus: #c7c2ff;
+  --colors-border-system-success-primary: #72f28e;
+  --colors-border-system-success-secondary: #42a959;
+  --colors-border-system-warning-primary: #ffae32;
+  --colors-border-system-warning-secondary: #ce8c28;
+  --colors-border-system-error-primary: #ff647e;
+  --colors-border-system-error-secondary: #b74357;
+  --colors-border-system-info-primary: #3e6dfc;
+  --colors-border-system-info-secondary: #3258cd;
+
+  /* ── Colors — Alpha / overlay ────────────────────────────── */
+  --colors-alpha-dialog: rgba(20, 21, 23, 0.23);
+  --colors-alpha-black-0: rgba(0, 0, 0, 0);
+  --colors-alpha-neutral-700-20: rgba(47, 54, 77, 0.2);
+  --colors-alpha-neutral-800-0: rgba(31, 35, 51, 0);
+  --colors-alpha-neutral-900-0: rgba(16, 18, 26, 0);
+  --colors-alpha-green-500-10: rgba(11, 254, 138, 0.1);
+  --colors-alpha-green-900-20: rgba(0, 31, 16, 0.2);
+  --colors-alpha-blue-900-20: rgba(0, 12, 48, 0.2);
+  --colors-alpha-brand-900-40: rgba(36, 31, 88, 0.4);
+  --colors-alpha-red-900-20: rgba(46, 11, 0, 0.2);
+  --colors-alpha-red-500-10: rgba(253, 71, 16, 0.1);
+
+  /* ── Colors — Ambient ────────────────────────────────────── */
+  --colors-ambiet-bg-red-900: #120709;
+  --colors-ambiet-bg-green-900: #071209;
+
+  /* ── Colors — Components ─────────────────────────────────── */
+  --colors-components-button-secondary-bg-hover: #353351;
+
+  /* ── Colors — Utilities ──────────────────────────────────── */
+  --colors-utilities-bg-section: #121212;
+
+  /* ── Spacing ─────────────────────────────────────────────── */
+  --spacing-none: 0px;
+  --spacing-xxs: 2px;
+  --spacing-xs: 4px;
+  --spacing-sm: 6px;
+  --spacing-md: 8px;
+  --spacing-lg: 12px;
+  --spacing-xl: 16px;
+  --spacing-2xl: 20px;
+  --spacing-3xl: 24px;
+  --spacing-4xl: 32px;
+  --spacing-5xl: 40px;
+  --spacing-6xl: 48px;
+  --spacing-7xl: 64px;
+  --spacing-8xl: 80px;
+  --spacing-9xl: 96px;
+  --spacing-10xl: 128px;
+  --spacing-11xl: 160px;
+
+  /* ── Radius ──────────────────────────────────────────────── */
+  --radius-none: 0px;
+  --radius-xxs: 4px;
+  --radius-xs-2: 6px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-2xl: 36px;
+  --radius-full: 9999px;
+
+  /* ── Typography — Font families ──────────────────────────── */
+  --font-family-headings: "Aeonik Pro", sans-serif;
+  --font-family-body: "Aeonik Pro", sans-serif;
+
+  /* ── Typography — Font weights ───────────────────────────── */
+  --font-weight-light: 300;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+
+  /* ── Typography — Display (Headings family, weight 500) ───── */
+  --display-1-size: 116px;
+  --display-1-line-height: 116px;
+  --display-1-weight: 500;
+  --display-1-letter-spacing: 0;
+  --display-2-size: 72px;
+  --display-2-line-height: 72px;
+  --display-2-weight: 500;
+  --display-2-letter-spacing: 0;
+  --display-3-size: 56px;
+  --display-3-line-height: 56px;
+  --display-3-weight: 500;
+  --display-3-letter-spacing: 0;
+
+  /* ── Typography — Heading (Headings family, weight 500) ───── */
+  --heading-1-size: 56px;
+  --heading-1-line-height: 64px;
+  --heading-1-weight: 500;
+  --heading-1-letter-spacing: 0;
+  --heading-2-size: 42px;
+  --heading-2-line-height: 48px;
+  --heading-2-weight: 500;
+  --heading-2-letter-spacing: 0;
+  --heading-3-size: 32px;
+  --heading-3-line-height: 40px;
+  --heading-3-weight: 500;
+  --heading-3-letter-spacing: 0;
+  --heading-4-size: 24px;
+  --heading-4-line-height: 28px;
+  --heading-4-weight: 500;
+  --heading-4-letter-spacing: 0;
+  --heading-5-size: 20px;
+  --heading-5-line-height: 24px;
+  --heading-5-weight: 500;
+  --heading-5-letter-spacing: 0;
+
+  /* ── Typography — Body (Body family, weight 400) ─────────── */
+  --body-1-size: 24px;
+  --body-1-line-height: 36px;
+  --body-1-weight: 400;
+  --body-1-letter-spacing: 0;
+  --body-2-size: 20px;
+  --body-2-line-height: 30px;
+  --body-2-weight: 400;
+  --body-2-letter-spacing: 0;
+  --body-3-size: 18px;
+  --body-3-line-height: 28px;
+  --body-3-weight: 400;
+  --body-3-letter-spacing: 0;
+  --body-4-size: 16px;
+  --body-4-line-height: 24px;
+  --body-4-weight: 400;
+  --body-4-letter-spacing: 0;
+  --body-5-size: 14px;
+  --body-5-line-height: 20px;
+  --body-5-weight: 400;
+  --body-5-letter-spacing: 0;
+  --body-6-size: 12px;
+  --body-6-line-height: 18px;
+  --body-6-weight: 400;
+  --body-6-letter-spacing: 0;
+  --body-7-size: 10px;
+  --body-7-line-height: 12px;
+  --body-7-weight: 400;
+  --body-7-letter-spacing: 0;
+
+  /* ── Typography — Label (Body family, weight 500) ────────── */
+  --label-1-size: 24px;
+  --label-1-line-height: 28px;
+  --label-1-weight: 500;
+  --label-1-letter-spacing: 0;
+  --label-2-size: 20px;
+  --label-2-line-height: 24px;
+  --label-2-weight: 500;
+  --label-2-letter-spacing: 0;
+  --label-3-size: 18px;
+  --label-3-line-height: 22px;
+  --label-3-weight: 500;
+  --label-3-letter-spacing: 0;
+  --label-4-size: 16px;
+  --label-4-line-height: 18px;
+  --label-4-weight: 500;
+  --label-4-letter-spacing: 0;
+  --label-5-size: 14px;
+  --label-5-line-height: 16px;
+  --label-5-weight: 500;
+  --label-5-letter-spacing: 0;
+  --label-6-size: 12px;
+  --label-6-line-height: 14px;
+  --label-6-weight: 500;
+  --label-6-letter-spacing: 0;
+  --label-7-size: 10px;
+  --label-7-line-height: 12px;
+  --label-7-weight: 500;
+  --label-7-letter-spacing: 0;
+
+  /* ── Typography — Button (Body family, weight 500, +5% tracking, capitalize) ── */
+  --button-1-size: 18px;
+  --button-1-line-height: 20px;
+  --button-1-weight: 500;
+  --button-1-letter-spacing: 0.05em;
+  --button-2-size: 14px;
+  --button-2-line-height: 16px;
+  --button-2-weight: 500;
+  --button-2-letter-spacing: 0.05em;
+  --button-3-size: 12px;
+  --button-3-line-height: 14px;
+  --button-3-weight: 500;
+  --button-3-letter-spacing: 0.05em;
+
+  /* ── Icons (size + stroke per scale) ─────────────────────── */
+  --icon-size-m: 24px;
+  --icon-stroke-m: 2px;
+  --icon-size-s: 20px;
+  --icon-stroke-s: 1.5px;
+  --icon-size-xs: 16px;
+  --icon-stroke-xs: 1.33px;
+  --icon-size-xxs: 12px;
+  --icon-stroke-xxs: 1px;
+}
